@@ -27,5 +27,4 @@ hackathon starter, and reworked into a focused pickup-request-and-tracking syste
 See `SETUP.md` for local setup instructions.
 
 ## Author
-**Jaideep Yadav**
-GitHub: [@jaideep-exe](https://github.com/jaideep-exe)
+**Aryan Yadav**
